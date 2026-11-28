@@ -47,6 +47,25 @@ def started_ids(path: str) -> set[str]:
     return {d["call_id"] for d in _events(path) if d.get("event") == "start"}
 
 
+def _unretried_errors(path: str) -> tuple[set[str], dict[str, dict]]:
+    events = _events(path)
+    latest = {d["call_id"]: d for d in events if d.get("event") == "result"}
+    last = {d["call_id"]: d for d in events}
+    return {cid for cid, d in latest.items() if d.get("error") and not d.get("retry")}, last
+
+
+def retry_ids(path: str) -> set[str]:
+    """Calls whose latest result is an error that has not been retried on its own yet."""
+    errors, last = _unretried_errors(path)
+    return {cid for cid in errors if last[cid].get("event") != "start"}
+
+
+def died_in_retry_ids(path: str) -> set[str]:
+    """Calls whose retry started but never finished: the runtime died during it."""
+    errors, last = _unretried_errors(path)
+    return {cid for cid in errors if last[cid].get("event") == "start"}
+
+
 def new_model_folders(before: set[str], after: set[str]) -> list[str]:
     return sorted(n for n in after - before if not n.startswith(".") and not n.endswith(".zip"))
 
@@ -170,7 +189,7 @@ def _error(e: BaseException) -> str:
         msg = str(e.java_exception.toString())
     except Exception:  # noqa: BLE001 - not a Java error, or the JVM is gone
         pass
-    return f"{type(e).__name__}: {msg.splitlines()[0][:300] if msg else ''}"
+    return f"{type(e).__name__}: {msg.splitlines()[0][:1000] if msg else ''}"
 
 
 def run_part_a(entries: list[dict], out_dir: str, recorder_jar: str, memory: str = "6G") -> None:
@@ -260,20 +279,57 @@ def run_part_b(plan: list[list[dict]], out_dir: str, memory: str = "8G") -> None
                 n_done += 1
                 print(f"[{n_done}/{total}] {item['call']['annotator']} {item['expected_key']} "
                       f"({item['size_mb']} MB, {item['why']})", flush=True)
-                _append(obs_path, {"call_id": item["call_id"], "event": "start"})
-                before = _listdir(cache)
-                out, reported, error, t0 = None, None, None, time.time()
-                try:
-                    out = call_model(call_from_entry(item), spark)
-                    reported = reported_engines(out)
-                except Exception as e:  # noqa: BLE001 - every outcome is recorded
-                    error = _error(e)
-                del out
-                rec = _result(item, cache, new_model_folders(before, _listdir(cache)), reported, error,
-                              round(time.time() - t0, 1))
-                _append(obs_path, rec)
-                _show(rec)
+                if _observe(item, spark, cache, obs_path)["error"]:
+                    # A failed load can leave this SparkContext broken for every later task, e.g. two
+                    # models' ONNX files sharing a name (see OnnxWrapper.addFileOnce): start a new one.
+                    stop_jvm()
+                    spark = None
         finally:
             stop_jvm()
             shutil.rmtree(work, ignore_errors=True)
     print(f"Part B: {len(done_ids(obs_path))} of {total} observed", flush=True)
+
+
+def _observe(item: dict, spark, cache: str, obs_path: str, retry: bool = False) -> dict:
+    _append(obs_path, {"call_id": item["call_id"], "event": "start"})
+    before = _listdir(cache)
+    out, reported, error, t0 = None, None, None, time.time()
+    try:
+        out = call_model(call_from_entry(item), spark)
+        reported = reported_engines(out)
+    except Exception as e:  # noqa: BLE001 - every outcome is recorded
+        error = _error(e)
+    del out
+    rec = _result(item, cache, new_model_folders(before, _listdir(cache)), reported, error, round(time.time() - t0, 1))
+    if retry:
+        rec["retry"] = True
+    _append(obs_path, rec)
+    _show(rec)
+    return rec
+
+
+def retry_part_b(plan: list[list[dict]], out_dir: str, memory: str = "8G") -> None:
+    """Run every call whose result is an error again, each alone: its own new JVM and empty folders.
+    The retry's result is the one that counts."""
+    obs_path = os.path.join(out_dir, "part_b_observations.jsonl")
+    first = {d["call_id"]: d for d in _events(obs_path) if d.get("event") == "result"}
+    for item in (i for b in plan for i in b if i["call_id"] in died_in_retry_ids(obs_path)):
+        # keep the first attempt's download check; only the load is unknown
+        rec = dict(first[item["call_id"]], reported=None, retry=True, seconds=None,
+                   error="the runtime died during the retry (likely out of memory)")
+        _append(obs_path, rec)
+        print(item["call"]["annotator"], item["expected_key"], "-> the runtime died during its retry", flush=True)
+    again = retry_ids(obs_path)
+    items = [i for b in plan for i in b if i["call_id"] in again]
+    print(f"Part B retry: {len(items)} calls that raised an error, each in a new Spark", flush=True)
+    for n, item in enumerate(items, 1):
+        work = os.path.join(out_dir, "part_b_work", f"retry_{n}")
+        cache = os.path.join(work, "cache")
+        print(f"[{n}/{len(items)}] {item['call']['annotator']} {item['expected_key']} ({item['size_mb']} MB)", flush=True)
+        try:
+            stop_jvm()
+            spark = start_jvm(cache, os.path.join(work, "tmp"), memory)
+            _observe(item, spark, cache, obs_path, retry=True)
+        finally:
+            stop_jvm()
+            shutil.rmtree(work, ignore_errors=True)
