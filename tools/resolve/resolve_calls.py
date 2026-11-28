@@ -14,7 +14,7 @@ import sys
 from dataclasses import asdict, dataclass
 
 REPO = "/Users/mac/work/sparknlp-1436"
-LIB_VERSION = "7.0.0"
+LIB_VERSION = "7.0.1"
 SPARK_VERSION = "3.5.0"
 LOCAL_APIS = ("loadSavedModel", "training")
 

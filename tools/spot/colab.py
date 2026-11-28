@@ -1,4 +1,4 @@
-"""Runs on Colab, against the pip-installed spark-nlp 7.0.0 on pyspark 3.5.0.
+"""Runs on Colab, against the pip-installed spark-nlp release on pyspark 3.5.0.
 
 Part A puts the recorder in front of the real release's downloader and replays every call.
 Part B runs each planned call for real: per batch a fresh JVM, an empty cache folder and its own
@@ -199,11 +199,13 @@ def run_part_a(entries: list[dict], out_dir: str, recorder_jar: str, memory: str
     print(f"Part A: {len(todo)} of {len(entries)} calls to replay", flush=True)
     if not todo:
         return
+    import sparknlp
+
     work = os.path.join(out_dir, "part_a_work")
     spark = start_jvm(os.path.join(work, "cache"), os.path.join(work, "tmp"), memory, jars=recorder_jar)
-    print("spark-nlp", spark._jvm.com.johnsnowlabs.util.Build.version(), "| spark", spark.version, flush=True)
+    print("spark-nlp", sparknlp.version(), "| spark", spark.version, flush=True)
     bridge = spark._jvm.taxonomy.RecorderBridge
-    bridge.install(res_path, "7.0.0", "3.5.0")
+    bridge.install(res_path, sparknlp.version(), spark.version)  # the installed versions: pinning changes nothing
     try:
         for i, e in enumerate(todo, 1):
             bridge.setCallId(e["call_id"])
