@@ -1,0 +1,1445 @@
+[
+ [
+  {
+   "call_id": "40e5780eae0216872c8c7b878219de49caf218d7",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "LLAMA2Transformer",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "llama_2_7b_chat_hf_int4_en_5.3.0_3.0_1708946358903",
+   "size_mb": 4694.1,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  }
+ ],
+ [
+  {
+   "call_id": "36c23d3417153a6a2f4e584e30b1e64d08fb0163",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "M2M100Transformer",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "m2m100_418M_xx_5.3.0_3.0_1708953899877",
+   "size_mb": 3026.3,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  }
+ ],
+ [
+  {
+   "call_id": "c20c6f0d7b245776201e6945e4352d3372f4946c",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "UAEEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "uae_large_v1_en_5.3.3_3.0_1712335736995",
+   "size_mb": 1237.3,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "85c0460ba6e6f6ec243695a0d7ca58f85bfc5dd4",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "OLMoTransformer",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "olmo_1b_int4_en_5.5.1_3.0_1739362135440",
+   "size_mb": 1082.7,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "31474a5e0e71b44d3cd45033ecda084cc70e508b",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "RoBertaForZeroShotClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "roberta_base_zero_shot_classifier_nli_en_5.4.2_3.0_1722768632651",
+   "size_mb": 465.6,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "fb02a643d8ac108d9d50e62b177d97182b3b7a5e",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "T5Transformer",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.seq2seq.T5Transformer",
+    "args": [
+     "google_t5_small_ssm_nq"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "google_t5_small_ssm_nq_en_4.0.0_3.0_1654004516744",
+   "size_mb": 179.1,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "3960dd43f7ab11c34172829de507b50da51adde1",
+   "call": {
+    "language": "python",
+    "api": "pretrained_pipeline",
+    "annotator": "PretrainedPipeline",
+    "fqcn": "",
+    "args": [
+     "onto_recognize_entities_bert_tiny"
+    ],
+    "kwargs": [
+     [
+      "lang",
+      "en"
+     ]
+    ]
+   },
+   "expected_key": "onto_recognize_entities_bert_tiny_en_4.4.2_3.4_1685058370008",
+   "size_mb": 31.7,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "c474cde23fb30080e4912da5e54debdf5753d4dd",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "TypedDependencyParserModel",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "dependency_typed_conllu_en_3.4.4_3.0_1656850770275",
+   "size_mb": 2.5,
+   "engines": [
+    "none"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "53cce1fff7ad0d068194bd9d3987bc5ef5dfc371",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "LemmatizerModel",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.LemmatizerModel",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "lemma_antbnc_en_2.0.2_2.4_1556480454569",
+   "size_mb": 0.9,
+   "engines": [
+    "none"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "20ac1e010b43be6087edd894d2af965f29840c03",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "WordSegmenterModel",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.ws.WordSegmenterModel",
+    "args": [
+     "wordseg_best",
+     "th"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "wordseg_best_th_3.0.0_3.0_1632311280102",
+   "size_mb": 0.1,
+   "engines": [
+    "none"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "ef885c858cd491dc9f70c1229ca37365b538293a",
+   "call": {
+    "language": "scala",
+    "api": "pretrained_pipeline",
+    "annotator": "PretrainedPipeline",
+    "fqcn": "com.johnsnowlabs.nlp.pretrained.PretrainedPipeline",
+    "args": [
+     "clean_slang"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "clean_slang_en_4.0.0_3.0_1655323105958",
+   "size_mb": 0.0,
+   "engines": [
+    "none"
+   ],
+   "why": "pipeline"
+  },
+  {
+   "call_id": "4697d46349fb94a0301284db37d2f4350ac21a4e",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "StopWordsCleaner",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "stopwords_en_en_2.5.4_2.4_1594742439135",
+   "size_mb": 0.0,
+   "engines": [
+    "none"
+   ],
+   "why": "none"
+  }
+ ],
+ [
+  {
+   "call_id": "50fbe793368ceeac659e18ed4e49834e2402d128",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "SentenceDetectorSaTModel",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "sat_12l_sm_xx_6.4.2_3.4_1781688715091",
+   "size_mb": 1039.4,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "f0273061bfea0e064421803aa862b6325bee8dea",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "VisionEncoderDecoderForImageCaptioning",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "image_captioning_vit_gpt2_en_5.5.1_3.0_1734225623678",
+   "size_mb": 1039.1,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "7c2936e0c460e173932f78f32e2a299838cfcdb2",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "XlmRoBertaForQuestionAnswering",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "xlm_roberta_base_qa_squad2_en_5.5.0_3.0_1725235082867",
+   "size_mb": 874.5,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "334b96ddc8ae69c11b6c55311b8bc9077741b532",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "AlbertForSequenceClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "albert_base_sequence_classifier_imdb_en_3.4.0_3.0_1639652560396",
+   "size_mb": 44.9,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "04cf18a45c1c8f1d27479db95d93023d872a7960",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "SentenceDetectorDLModel",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.sentence_detector_dl.SentenceDetectorDLModel",
+    "args": [
+     "sentence_detector_dl",
+     "xx"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "sentence_detector_dl_xx_2.7.0_2.4_1609610616998",
+   "size_mb": 0.5,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "6cb7a9ded8d1fc0c4b182119610cb64ec4031664",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "SentenceDetectorDLModel",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "sentence_detector_dl_en_2.7.0_2.4_1609611052663",
+   "size_mb": 0.4,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "tensorflow"
+  }
+ ],
+ [
+  {
+   "call_id": "3d5bf6e89b2ae85a33c9e44bc614163ffc567923",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "BartForZeroShotClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "bart_large_zero_shot_classifier_mnli_en_5.5.1_3.0_1737639252080",
+   "size_mb": 975.7,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "17e08e14afcae3ad73f23a3e699fb5ef62439f2e",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "AlbertForZeroShotClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "albert_zero_shot_classifier_onnx_en_5.4.2_3.0_1722962402973",
+   "size_mb": 834.1,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "9f15dc633eef357589daec8b77d58a1757555f55",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "MxbaiEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "mxbai_large_v1_en_5.4.2_3.0_1721143405168",
+   "size_mb": 793.8,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "f94704444b4e431a850caf23853ea4cbe29022f4",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "MPNetForTokenClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "mpnet_base_token_classifier_en_5.4.0_3.0_1719843589238",
+   "size_mb": 395.9,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  }
+ ],
+ [
+  {
+   "call_id": "bcc5ce34b7a15462f837346dd79d946ad51c375f",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "RoBertaForQuestionAnswering",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "roberta_base_qa_squad2_en_5.2.1_3.0_1703193090252",
+   "size_mb": 463.5,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "49927cb01bccf00c3999c4e3bbf0598b8945d7da",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DeBertaForZeroShotClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "deberta_base_zero_shot_classifier_mnli_anli_v3_en_5.5.1_3.0_1734208095378",
+   "size_mb": 439.7,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "aa89d5c2839b07451ac81935c335a86d4def7cd9",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DeBertaEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "deberta_v3_base_en_5.5.0_3.0_1725261194036",
+   "size_mb": 435.2,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "b2ac7e28328e9f3f86f1d90048ea1a75c24b975f",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "AutoGGUFReranker",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "bge_reranker_v2_m3_Q4_K_M_en_6.1.2_3.0_1756718229635",
+   "size_mb": 416.0,
+   "engines": [
+    "llama.cpp"
+   ],
+   "why": "llama.cpp"
+  },
+  {
+   "call_id": "5f24e127bdac4aa02d84cb17623550f04fc65449",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "CamemBertForZeroShotClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "camembert_zero_shot_classifier_xnli_onnx_fr_5.4.2_3.0_1721147285959",
+   "size_mb": 414.1,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "5655330a9cd5729c4b8d0a22fbe323a0cac95843",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "BertForMultipleChoice",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "bert_base_uncased_multiple_choice_en_6.1.0_3.0_1762245877790",
+   "size_mb": 409.4,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "84a7e730147873f4df13035ac93e5a3e70e337f7",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "BertForZeroShotClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "bert_zero_shot_classifier_mnli_xx_5.2.4_3.4_1706784558791",
+   "size_mb": 409.1,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "b35ff662b817dfabb9cc8a14678d91aeb6b850dd",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "NerCrfModel",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.ner.crf.NerCrfModel",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "ner_crf_en_3.0.0_3.0_1616965829076",
+   "size_mb": 10.7,
+   "engines": [
+    "none"
+   ],
+   "why": "fill"
+  }
+ ],
+ [
+  {
+   "call_id": "2865b13639fabc7c5ad14af9fd16389c68019512",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "MPNetEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "all_mpnet_base_v2_en_5.1.1_3.0_1694164524893",
+   "size_mb": 406.6,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "e94b0b06119f4cd918252c6686e0d0267a600cfe",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "InstructorEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "instructor_base_en_5.4.2_3.0_1722602498531",
+   "size_mb": 406.0,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "7617ff233b534abe8266105a0d5933726298c410",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "SnowFlakeEmbeddings",
+    "fqcn": "com.johnsnowlabs.nlp.embeddings.SnowFlakeEmbeddings",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "snowflake_artic_m_en_5.4.2_3.0_1721136236413",
+   "size_mb": 405.7,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "9ebc689246801eb56f73ab79a266190b601c226e",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "MPNetForQuestionAnswering",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "mpnet_base_question_answering_squad2_en_5.2.4_3.0_1705756189243",
+   "size_mb": 403.5,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "90e5a704605a4e180c5e1831ab88b7b7a11f21b4",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "BertForQuestionAnswering",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "bert_base_cased_qa_squad2_en_5.4.2_3.0_1724809684651",
+   "size_mb": 403.4,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "7433d9ea74cdcb63a1857e3c3c796c81777d6937",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "MPNetForSequenceClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "mpnet_sequence_classifier_ukr_message_en_5.2.3_3.0_1704907644396",
+   "size_mb": 403.2,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "477f63cc6cbc82ee33c5ac4e8f7d3d189c87a12a",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "CLIPForZeroShotClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "zero_shot_classifier_clip_vit_base_patch32_en_5.2.0_3.0_1701541274927",
+   "size_mb": 392.8,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "2eba6c3bdd9df033c8beb89c5ee360ad5ab597d2",
+   "call": {
+    "language": "scala",
+    "api": "pretrained_pipeline",
+    "annotator": "PretrainedPipeline",
+    "fqcn": "com.johnsnowlabs.nlp.pretrained.PretrainedPipeline",
+    "args": [
+     "explain_document_dl",
+     "en"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "explain_document_dl_en_6.3.0_3.4_1770415368729",
+   "size_mb": 176.1,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  }
+ ],
+ [
+  {
+   "call_id": "41cead515c77b1719cb46792ae1a42b2203b3d47",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "ViTForImageClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "image_classifier_vit_base_patch16_224_en_5.4.2_3.0_1721418812161",
+   "size_mb": 324.0,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "50bf70e5c0373432f857eecd3738c54bb8ba6c7c",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "RoBertaForQuestionAnswering",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.classifier.dl.RoBertaForQuestionAnswering",
+    "args": [
+     "roberta_qa_distilroberta_base_squad_v2",
+     "en",
+     "public/models"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "roberta_qa_distilroberta_base_squad_v2_en_5.2.1_3.0_1703207123000",
+   "size_mb": 306.7,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "3ac5b8babc1284587f5cad05bfd38cd51f3f2d2f",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "RoBertaEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "roberta_base_en_5.0.0_3.0_1687951314039",
+   "size_mb": 298.2,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "d5d6c41460865989e2bde2bc9277eb4416193371",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "RoBertaSentenceEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "sent_roberta_base_en_5.4.0_3.4_1718213024958",
+   "size_mb": 297.8,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "81bc0ca29610e4f9a88cf7193a2707ec84c134be",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "CamemBertEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "camembert_base_fr_5.5.1_3.0_1734227773927",
+   "size_mb": 264.0,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "4ecfdda9c152cf04ec2f11858cc171fd570c2a4f",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DeBertaForSequenceClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "deberta_v3_xsmall_sequence_classifier_imdb_en_3.4.3_3.0_1649511788800",
+   "size_mb": 250.8,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "e92aebe588afb4e874421ad124c6874711dd0259",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DeBertaForQuestionAnswering",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "deberta_v3_xsmall_qa_squad2_en_5.5.0_3.0_1725218883539",
+   "size_mb": 250.6,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "ff7bb603efb47673e4f36e3598c1995bf27da629",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DistilBertForZeroShotClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "distilbert_base_zero_shot_classifier_uncased_mnli_en_5.5.1_3.0_1734309637080",
+   "size_mb": 249.5,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "2b7903c46222b1ebd800b019e354f702346701cd",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DistilBertForMultipleChoice",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "distilbert_base_uncased_multiple_choice_en_6.1.0_3.0_1764977843048",
+   "size_mb": 249.4,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "260dcb691683f3c9db81ef500249e79d92293725",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DistilBertForSequenceClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "distilbert_base_sequence_classifier_imdb_en_3.3.3_3.0_1637502669757",
+   "size_mb": 246.3,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "c79484f3aa96881e911fe38f1952b0b77aabf49b",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DistilBertForTokenClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "distilbert_base_token_classifier_conll03_en_3.2.0_2.4_1628173085206",
+   "size_mb": 244.1,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "e6fb88b82afc939c41008d6d05e9bad1135f4a4b",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DependencyParserModel",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "dependency_conllu_en_3.4.4_3.0_1656845289670",
+   "size_mb": 17.5,
+   "engines": [
+    "none"
+   ],
+   "why": "fill"
+  }
+ ],
+ [
+  {
+   "call_id": "d7cf47bac152d4b410a13269bce0131caf73e0db",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DistilBertEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "distilbert_base_cased_en_6.1.0_3.0_1762495659699",
+   "size_mb": 243.8,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "302c6261b8b935ee0fdefbff03718f9896d9e93c",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DistilBertForQuestionAnswering",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "distilbert_base_cased_qa_squad2_en_5.5.0_3.0_1725946219459",
+   "size_mb": 243.6,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "3a40d724b4e99c1fc20b6a5df6cb6ca21211009d",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "WhisperForCTC",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.audio.WhisperForCTC",
+    "args": [
+     "asr_whisper_tiny",
+     "xx"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "asr_whisper_tiny_xx_5.1.4_3.4_1697616953370",
+   "size_mb": 242.8,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "fe3e41dd8ea9aa0c8ff54c5cc8a046c927f802d9",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "WhisperForCTC",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.audio.WhisperForCTC",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "asr_whisper_tiny_opt_xx_5.1.1_3.0_1693213918398",
+   "size_mb": 239.3,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "da0f01df0b1b0a14a7b59f4d5f2c56d00d11485d",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "Wav2Vec2ForCTC",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "asr_wav2vec2_base_960h_en_4.2.0_3.0_1663934856069",
+   "size_mb": 227.6,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "febe506094d99834e69190688efcf7c9fb2f0fe9",
+   "call": {
+    "language": "scala",
+    "api": "pretrained_pipeline",
+    "annotator": "PretrainedPipeline",
+    "fqcn": "com.johnsnowlabs.nlp.pretrained.PretrainedPipeline",
+    "args": [
+     "pipeline_asr_wav2vec2_base_960h"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "pipeline_asr_wav2vec2_base_960h_en_4.2.0_3.0_1663934860018",
+   "size_mb": 227.6,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "b6c98f91d7009067ca561ca5c64d2fb85781b727",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "DeBertaForTokenClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "deberta_v3_xsmall_token_classifier_conll03_en_3.4.4_3.0_1651825741801",
+   "size_mb": 224.9,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "04886af89f91b495a74e749f61be2ba2f169c812",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "AlbertEmbeddings",
+    "fqcn": "",
+    "args": [
+     "albert_embeddings_albert_xlarge_v1"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "albert_embeddings_albert_xlarge_v1_en_3.4.2_3.0_1649954213986",
+   "size_mb": 221.6,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "82d424c1d9d7da953c7dd617d5076e7c153e99a5",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "WordEmbeddingsModel",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "glove_100d_en_2.4.0_2.4_1579690104032",
+   "size_mb": 152.4,
+   "engines": [
+    "none"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "e8e0c0689da013c42684875da5e512c9e8340fec",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "BertSentenceEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "sent_small_bert_L2_768_en_2.6.0_2.4_1598350960245",
+   "size_mb": 146.4,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "84583fa3e73c1da4a41e612267cb365a8093ace1",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "BertEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "small_bert_L2_768_en_5.0.0_3.0_1687953630830",
+   "size_mb": 141.9,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "3570c2f6c42285adebcdbd24f83ce3536563ac4b",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "SwinForImageClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "image_classifier_swin_base_patch4_window7_224_en_4.3.0_3.2_1680009795827",
+   "size_mb": 108.0,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "3e16206564ff1afb7c4aff22a62cc7265c1c701c",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "ConvNextForImageClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "image_classifier_convnext_tiny_224_local_en_5.0.0_3.0_1688564243397",
+   "size_mb": 107.6,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "503b45bed24c28c600934d08fbf69dcbb40f5a2d",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "ContextSpellCheckerModel",
+    "fqcn": "",
+    "args": [
+     "spellcheck_dl",
+     "en"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "spellcheck_dl_en_3.4.1_3.0_1648457196011",
+   "size_mb": 99.7,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "86633eb6caf915ae2a35840a762cc9f97117d28f",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "CrossEncoder",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "cross_encoder_ms_marco_minilm_l6_v2_en_6.4.2_3.4_1784490146617",
+   "size_mb": 84.2,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "169cab3f8b101e988c19ed5a268d85cf18a583a5",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "E5Embeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "e5_small_en_5.5.1_3.0_1734396836658",
+   "size_mb": 79.9,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "1e2b5ce420f57d3fc3b0287f2ef332f81c01c4bd",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "BGEEmbeddings",
+    "fqcn": "com.johnsnowlabs.nlp.embeddings.BGEEmbeddings",
+    "args": [
+     "bge_small_en_v1.5"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "bge_small_en_v1.5_en_5.5.1_3.0_1737033852599",
+   "size_mb": 78.9,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "7fdbedc51e9737f9d2e21070c6f23a81679003ec",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "AlbertForMultipleChoice",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "albert_base_uncased_multiple_choice_en_6.1.0_3.0_1763650099206",
+   "size_mb": 44.2,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "769cdc85a0940adfa8deda70ade8719df9fd0a02",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "AlbertForTokenClassification",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "albert_base_token_classifier_conll03_en_3.3.0_3.0_1632660795297",
+   "size_mb": 42.6,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "2d7364f0172bdc363fedfba041119d90d9145822",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "AlbertForQuestionAnswering",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.classifier.dl.AlbertForQuestionAnswering",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "albert_base_qa_squad2_en_5.5.0_3.0_1726866588603",
+   "size_mb": 42.0,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  }
+ ],
+ [
+  {
+   "call_id": "9e85a585eb18a3976c07abcb8364f3f60115bbda",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "AlbertEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "albert_base_uncased_en_5.0.2_3.0_1690935260361",
+   "size_mb": 42.0,
+   "engines": [
+    "onnx"
+   ],
+   "why": "onnx"
+  },
+  {
+   "call_id": "4e24718484b1d90e0ec7f9fab5ca9c1616f4a7c4",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "ClassifierDLModel",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.classifier.dl.ClassifierDLModel",
+    "args": [
+     "classifierdl_use_trec50"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "classifierdl_use_trec50_en_2.7.1_2.4_1610118328412",
+   "size_mb": 22.2,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "c2b979eb9663503ad81ebd35d728aff9a777f3b3",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "MiniLMEmbeddings",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "minilm_l6_v2_en_5.5.1_3.0_1750674121132",
+   "size_mb": 17.2,
+   "engines": [
+    "openvino"
+   ],
+   "why": "openvino"
+  },
+  {
+   "call_id": "0386481c943cff0edb94ce1673015d138bf3e968",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "BertSentenceEmbeddings",
+    "fqcn": "",
+    "args": [
+     "sent_small_bert_L2_128"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "sent_small_bert_L2_128_en_2.6.0_2.4_1598350305687",
+   "size_mb": 16.9,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "3672b3c3c9ccf791b3ef96a52cef4524dfc03259",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "BertEmbeddings",
+    "fqcn": "com.johnsnowlabs.nlp.embeddings.BertEmbeddings",
+    "args": [
+     "small_bert_L2_128"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "small_bert_L2_128_en_2.6.0_2.4_1598344320681",
+   "size_mb": 16.9,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "092e44c55c5c3047ee65c2da81c7b74f85749f22",
+   "call": {
+    "language": "scala",
+    "api": "pretrained",
+    "annotator": "NerDLModel",
+    "fqcn": "com.johnsnowlabs.nlp.annotators.ner.dl.NerDLModel",
+    "args": [
+     "onto_small_bert_L2_128"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "onto_small_bert_L2_128_en_2.7.0_2.4_1607198998042",
+   "size_mb": 14.4,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "f0d0289ade69f3a7f5fa3f09771897c8d7ce51f8",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "NerDLModel",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "ner_dl_en_2.4.3_2.4_1584624950746",
+   "size_mb": 14.3,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "da9f4382c38065cc9c4402c25d9eddf5f689e612",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "LanguageDetectorDL",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "ld_wiki_tatoeba_cnn_21_xx_2.7.0_2.4_1607177877570",
+   "size_mb": 7.5,
+   "engines": [
+    "tensorflow"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "09747eb3fa897d1ae35f49c9a2f87bd61910ed32",
+   "call": {
+    "language": "scala",
+    "api": "pretrained_pipeline",
+    "annotator": "PretrainedPipeline",
+    "fqcn": "com.johnsnowlabs.nlp.pretrained.PretrainedPipeline",
+    "args": [
+     "pipeline_basic"
+    ],
+    "kwargs": []
+   },
+   "expected_key": "pipeline_basic_en_1.8.0_2.4_1545435998968",
+   "size_mb": 5.5,
+   "engines": [
+    "none"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "9b2ae63beb639d0fede191d43f117d7f5e8933a5",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "NorvigSweetingModel",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "spellcheck_norvig_en_3.1.3_3.0_1631046343759",
+   "size_mb": 4.4,
+   "engines": [
+    "none"
+   ],
+   "why": "fill"
+  },
+  {
+   "call_id": "4e1554979b9043bb0ab3d0f8a037cbcb1b9837ae",
+   "call": {
+    "language": "python",
+    "api": "pretrained",
+    "annotator": "PerceptronModel",
+    "fqcn": "",
+    "args": [],
+    "kwargs": []
+   },
+   "expected_key": "pos_anc_en_3.0.0_3.0_1614962126490",
+   "size_mb": 4.1,
+   "engines": [
+    "none"
+   ],
+   "why": "fill"
+  }
+ ]
+]
